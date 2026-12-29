@@ -1,10 +1,10 @@
 # Kullanım Koşulları
 
-Ehliyet Sınavı Hazırlık 2027 uygulaması
+Ehliyet Sınav Soruları 2027 uygulaması
 
 Son güncelleme: 14 Aralık 2026
 
-Bu koşullar, MT Education & Software tarafından geliştirilen Ehliyet Sınavı Hazırlık 2027 uygulamasının kullanımına uygulanır. Uygulamayı kullanarak bu koşulları kabul etmiş olursunuz. İletişim: mtedusoft.destek@gmail.com
+Bu koşullar, MT Education & Software tarafından geliştirilen Ehliyet Sınav Soruları 2027 uygulamasının kullanımına uygulanır. Uygulamayı kullanarak bu koşulları kabul etmiş olursunuz. İletişim: mtedusoft.destek@gmail.com
 
 ## Hizmetin niteliği
 
